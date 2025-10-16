@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/consolecraft/static/css/main.682999b0.css",
+    "main.js": "/consolecraft/static/js/main.7be01e12.js",
+    "static/media/eraser.png": "/consolecraft/static/media/eraser.c5c01bee6774286fb0c4.png",
+    "index.html": "/consolecraft/index.html",
+    "main.682999b0.css.map": "/consolecraft/static/css/main.682999b0.css.map",
+    "main.7be01e12.js.map": "/consolecraft/static/js/main.7be01e12.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.682999b0.css",
+    "static/js/main.7be01e12.js"
+  ]
+}
